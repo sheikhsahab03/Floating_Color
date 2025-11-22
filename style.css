@@ -13,6 +13,25 @@ body {
     background: #111111;
     color: #ffffff;
 }
+.content {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.profile {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 3;
+    margin-bottom: 10px;
+    /*box-shadow: 
+        0 0 10px #00b7ff,
+        0 0 20px #ff30ff,
+        0 0 40px #00b7ff;*/
+}
 .card {
     width: 190px;
     height: 254px;
@@ -36,7 +55,18 @@ body {
     height: 120%;
     background: linear-gradient(180deg, #00b7ff,#ff30ff);
     animation: rotate 3s linear infinite;
+    filter: blur(20px);
 }
+/*.card::before {
+    content: "";
+    position: absolute;
+    width: 140px;
+    height: 140%;
+    background: linear-gradient(180deg, #00b7ff, #ff30ff, #00b7ff);
+    animation: rotate 2.5s linear infinite;
+    filter: blur(35px);
+    z-index: 1;
+}*/
 @keyframes rotate {
     form {
         transform: rotate(0deg);
@@ -51,4 +81,14 @@ body {
     inset: 5px;
     background: #07182E;
     border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0, 183, 255, 0.4);
 }
+/*.card::after {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    background: #07182E;
+    border-radius: 15px;
+    box-shadow: inset 0 0 20px #00b7ff44;
+    z-index: 2;
+}*/
